@@ -16,6 +16,7 @@ RUN apk update -f \
     openssl \
     perl \
     aria2 \
+    deno \
     exiv2 \
     ffmpeg \
     jq \

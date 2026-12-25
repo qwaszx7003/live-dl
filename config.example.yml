@@ -80,7 +80,8 @@ config:
   # Default: false
   ytdl_stream: false
 
-  # Passing additional options to youtube-dl. options should be quoted
+  # Passing additional options to yt-dlp. Quote options containing spaces.
+  # To enable YouTube JavaScript support, set: --js-runtimes deno
   # Default: ""
   ytdl_args: ""
 

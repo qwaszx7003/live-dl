@@ -27,6 +27,10 @@ Monitor and download live streams from YouTube.
 
 Tested on macOS up to 11.2.3, should be working on Ubuntu and RHEL. Running live-dl inside a container is recommended.
 
+Deno is included in the Docker image for yt-dlp's optional JavaScript runtime support. To enable
+it, set `ytdl_args: --js-runtimes deno` in `config.yml`. When running live-dl outside Docker,
+install Deno separately before using this option.
+
 ## Available Tags
 
 - `latest`: the latest tagged release
